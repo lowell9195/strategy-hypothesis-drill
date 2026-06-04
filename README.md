@@ -1,5 +1,7 @@
 # Strategy Hypothesis Drill
 
+**Repository:** https://github.com/lowell9195/strategy-hypothesis-drill
+
 A Claude [Agent Skill](https://docs.claude.com) that turns vague strategic thinking into a single **falsifiable hypothesis** — then designs the cheapest test for it and a portfolio of independent backup approaches.
 
 Most strategy conversations stall because the *question* is pitched one level of abstraction too high. Framings like "go wide or deep" or "move fast or move deliberately" make everyone in the room sound smart while letting them skip the hard, specific thinking about which concrete bet wins which concrete customer. The truth is always one level down. This skill drags the thinking down there — and keeps it there.
